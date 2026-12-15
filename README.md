@@ -15,7 +15,7 @@
 <img src="./hd-about.svg" width="620" alt="about"/>
 
 > Electrical Engineering student at ABU, Zaria, Nigeria.<br>
-> Confused by hardware and software in equal measure.
+> Confused by hardware and software in equal measure
 
 My first project was a chatbot I built at 11. It was bad. I've been<br>
 building ever since, learning mostly by brute-force trial and error, and<br>
